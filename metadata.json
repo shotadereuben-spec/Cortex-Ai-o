@@ -1,0 +1,6 @@
+{
+  "name": "Cortex AI",
+  "description": "Created by Shotade Reuben OluwaDamilola (Nigeria). Features AI Chat & Multimodal File Analysis, School Assistant (Primary to University), Web Search & Live Updates, and Coding Architect & Guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
